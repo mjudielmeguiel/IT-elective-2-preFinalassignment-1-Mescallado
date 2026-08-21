@@ -1,0 +1,39 @@
+﻿@model IEnumerable<it_elective_2_prelim_assignment_1_Mescallado.Models.Ticket>
+
+@{
+    ViewData["Title"] = "Tickets";
+}
+
+<h1>Tickets</h1>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Ticket ID</th>
+            <th>Subject</th>
+            <th>Customer</th>
+            <th>Category</th>
+            <th>Priority</th>
+            <th>Status</th>
+            <th>Created Date</th>
+            <th>Due Date</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var t in Model)
+        {
+            <tr>
+                <td>@t.Id</td>
+                <td>
+                    <a asp-action="Details" asp-route-id="@t.Id">@t.Title</a>
+                </td>
+                <td>@t.Requester?.Name</td>
+                <td>—</td>
+                <td>@t.Priority</td>
+                <td>@t.Status</td>
+                <td>@t.CreatedAt</td>
+                <td>—</td>
+            </tr>
+        }
+    </tbody>
+</table>

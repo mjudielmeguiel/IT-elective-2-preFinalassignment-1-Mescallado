@@ -1,0 +1,623 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|c:\\users\\mjudi\\desktop\\it-elective-2-prelim-assignment-1-mescallado\\views\\tickets\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|solutionrelative:views\\tickets\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|c:\\users\\mjudi\\desktop\\it-elective-2-prelim-assignment-1-mescallado\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|solutionrelative:models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|c:\\users\\mjudi\\desktop\\it-elective-2-prelim-assignment-1-mescallado\\views\\tickets\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|solutionrelative:views\\tickets\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|c:\\users\\mjudi\\desktop\\it-elective-2-prelim-assignment-1-mescallado\\controllers\\ticketscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|solutionrelative:controllers\\ticketscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|c:\\users\\mjudi\\desktop\\it-elective-2-prelim-assignment-1-mescallado\\views\\customers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|solutionrelative:views\\customers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|c:\\users\\mjudi\\desktop\\it-elective-2-prelim-assignment-1-mescallado\\views\\customers\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|solutionrelative:views\\customers\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|c:\\users\\mjudi\\desktop\\it-elective-2-prelim-assignment-1-mescallado\\views\\teams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|solutionrelative:views\\teams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|c:\\users\\mjudi\\desktop\\it-elective-2-prelim-assignment-1-mescallado\\controllers\\teamscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|solutionrelative:controllers\\teamscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|c:\\users\\mjudi\\desktop\\it-elective-2-prelim-assignment-1-mescallado\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|c:\\users\\mjudi\\desktop\\it-elective-2-prelim-assignment-1-mescallado\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|solutionrelative:controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|c:\\users\\mjudi\\desktop\\it-elective-2-prelim-assignment-1-mescallado\\views\\employees\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|solutionrelative:views\\employees\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|c:\\users\\mjudi\\desktop\\it-elective-2-prelim-assignment-1-mescallado\\views\\departments\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|solutionrelative:views\\departments\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|c:\\users\\mjudi\\desktop\\it-elective-2-prelim-assignment-1-mescallado\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|solutionrelative:controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|c:\\users\\mjudi\\desktop\\it-elective-2-prelim-assignment-1-mescallado\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|solutionrelative:controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|c:\\users\\mjudi\\desktop\\it-elective-2-prelim-assignment-1-mescallado\\views\\employees\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|solutionrelative:views\\employees\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|c:\\users\\mjudi\\desktop\\it-elective-2-prelim-assignment-1-mescallado\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|solutionrelative:models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|c:\\users\\mjudi\\desktop\\it-elective-2-prelim-assignment-1-mescallado\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|c:\\users\\mjudi\\desktop\\it-elective-2-prelim-assignment-1-mescallado\\data\\helpdeskcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|solutionrelative:data\\helpdeskcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|c:\\users\\mjudi\\desktop\\it-elective-2-prelim-assignment-1-mescallado\\models\\tickettag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|solutionrelative:models\\tickettag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|c:\\users\\mjudi\\desktop\\it-elective-2-prelim-assignment-1-mescallado\\models\\ticketattachment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|solutionrelative:models\\ticketattachment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|c:\\users\\mjudi\\desktop\\it-elective-2-prelim-assignment-1-mescallado\\models\\ticketcomment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|solutionrelative:models\\ticketcomment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|c:\\users\\mjudi\\desktop\\it-elective-2-prelim-assignment-1-mescallado\\models\\ticketstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|solutionrelative:models\\ticketstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|c:\\users\\mjudi\\desktop\\it-elective-2-prelim-assignment-1-mescallado\\models\\ticketpriority.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|solutionrelative:models\\ticketpriority.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|c:\\users\\mjudi\\desktop\\it-elective-2-prelim-assignment-1-mescallado\\models\\ticketcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|solutionrelative:models\\ticketcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|c:\\users\\mjudi\\desktop\\it-elective-2-prelim-assignment-1-mescallado\\models\\tag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|solutionrelative:models\\tag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|c:\\users\\mjudi\\desktop\\it-elective-2-prelim-assignment-1-mescallado\\models\\teammember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|solutionrelative:models\\teammember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|c:\\users\\mjudi\\desktop\\it-elective-2-prelim-assignment-1-mescallado\\models\\team.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|solutionrelative:models\\team.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|c:\\users\\mjudi\\desktop\\it-elective-2-prelim-assignment-1-mescallado\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|solutionrelative:models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|c:\\users\\mjudi\\desktop\\it-elective-2-prelim-assignment-1-mescallado\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|solutionrelative:models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|c:\\users\\mjudi\\desktop\\it-elective-2-prelim-assignment-1-mescallado\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|c:\\users\\mjudi\\desktop\\it-elective-2-prelim-assignment-1-mescallado\\models\\ticketassignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|solutionrelative:models\\ticketassignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|c:\\users\\mjudi\\desktop\\it-elective-2-prelim-assignment-1-mescallado\\wwwroot\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|solutionrelative:wwwroot\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|c:\\users\\mjudi\\desktop\\it-elective-2-prelim-assignment-1-mescallado\\wwwroot\\database.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{2A187AF9-5797-F93C-0C16-6EAD87420716}|it-elective-2-prelim-assignment-1-Mescallado.csproj|solutionrelative:wwwroot\\database.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Models\\Ticket.cs",
+              "RelativeDocumentMoniker": "Models\\Ticket.cs",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Models\\Ticket.cs",
+              "RelativeToolTip": "Models\\Ticket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T16:33:19.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TicketsController.cs",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Controllers\\TicketsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TicketsController.cs",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Controllers\\TicketsController.cs",
+              "RelativeToolTip": "Controllers\\TicketsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T12:51:18.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Views\\Tickets\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Tickets\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Views\\Tickets\\Index.cshtml",
+              "RelativeToolTip": "Views\\Tickets\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-21T15:46:22.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Views\\Tickets\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Tickets\\Details.cshtml",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Views\\Tickets\\Details.cshtml",
+              "RelativeToolTip": "Views\\Tickets\\Details.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwEgAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-21T15:47:05.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Views\\Customers\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Customers\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Views\\Customers\\Index.cshtml",
+              "RelativeToolTip": "Views\\Customers\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-21T16:03:09.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Views\\Customers\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Views\\Customers\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Views\\Customers\\Index.cshtml.cs",
+              "RelativeToolTip": "Views\\Customers\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T16:12:37.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Views\\Teams\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Teams\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Views\\Teams\\Index.cshtml",
+              "RelativeToolTip": "Views\\Teams\\Index.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-21T15:30:32.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TeamsController.cs",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Controllers\\TeamsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TeamsController.cs",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Controllers\\TeamsController.cs",
+              "RelativeToolTip": "Controllers\\TeamsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T12:50:53.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T13:00:27.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Views\\Employees\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Employees\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Views\\Employees\\Index.cshtml",
+              "RelativeToolTip": "Views\\Employees\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-21T15:24:27.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CustomersController.cs",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "Controllers\\CustomersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T12:51:08.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Views\\Departments\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Departments\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Views\\Departments\\Index.cshtml",
+              "RelativeToolTip": "Views\\Departments\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-21T13:05:24.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmployeesController.cs",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T12:50:41.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DepartmentsController.cs",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Controllers\\DepartmentsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DepartmentsController.cs",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Controllers\\DepartmentsController.cs",
+              "RelativeToolTip": "Controllers\\DepartmentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T12:50:29.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Views\\Employees\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Views\\Employees\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Views\\Employees\\Index.cshtml.cs",
+              "RelativeToolTip": "Views\\Employees\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T15:35:08.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Models\\Employee.cs",
+              "RelativeToolTip": "Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T12:52:00.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-21T13:00:15.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "HelpDeskContext.cs",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Data\\HelpDeskContext.cs",
+              "RelativeDocumentMoniker": "Data\\HelpDeskContext.cs",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Data\\HelpDeskContext.cs",
+              "RelativeToolTip": "Data\\HelpDeskContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T12:55:04.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TicketTag.cs",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Models\\TicketTag.cs",
+              "RelativeDocumentMoniker": "Models\\TicketTag.cs",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Models\\TicketTag.cs",
+              "RelativeToolTip": "Models\\TicketTag.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T12:54:12.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TicketAttachment.cs",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Models\\TicketAttachment.cs",
+              "RelativeDocumentMoniker": "Models\\TicketAttachment.cs",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Models\\TicketAttachment.cs",
+              "RelativeToolTip": "Models\\TicketAttachment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T12:54:25.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TicketComment.cs",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Models\\TicketComment.cs",
+              "RelativeDocumentMoniker": "Models\\TicketComment.cs",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Models\\TicketComment.cs",
+              "RelativeToolTip": "Models\\TicketComment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T12:53:46.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TicketStatus.cs",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Models\\TicketStatus.cs",
+              "RelativeDocumentMoniker": "Models\\TicketStatus.cs",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Models\\TicketStatus.cs",
+              "RelativeToolTip": "Models\\TicketStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T12:53:18.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TicketPriority.cs",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Models\\TicketPriority.cs",
+              "RelativeDocumentMoniker": "Models\\TicketPriority.cs",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Models\\TicketPriority.cs",
+              "RelativeToolTip": "Models\\TicketPriority.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T12:53:06.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TicketCategory.cs",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Models\\TicketCategory.cs",
+              "RelativeDocumentMoniker": "Models\\TicketCategory.cs",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Models\\TicketCategory.cs",
+              "RelativeToolTip": "Models\\TicketCategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T12:52:57.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Tag.cs",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Models\\Tag.cs",
+              "RelativeDocumentMoniker": "Models\\Tag.cs",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Models\\Tag.cs",
+              "RelativeToolTip": "Models\\Tag.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T12:53:58.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "TeamMember.cs",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Models\\TeamMember.cs",
+              "RelativeDocumentMoniker": "Models\\TeamMember.cs",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Models\\TeamMember.cs",
+              "RelativeToolTip": "Models\\TeamMember.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T12:52:22.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Team.cs",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Models\\Team.cs",
+              "RelativeDocumentMoniker": "Models\\Team.cs",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Models\\Team.cs",
+              "RelativeToolTip": "Models\\Team.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T12:52:11.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Models\\Customer.cs",
+              "RelativeToolTip": "Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T12:52:33.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "Models\\Department.cs",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Models\\Department.cs",
+              "RelativeToolTip": "Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T12:51:50.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-21T14:28:28.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "TicketAssignment.cs",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Models\\TicketAssignment.cs",
+              "RelativeDocumentMoniker": "Models\\TicketAssignment.cs",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\Models\\TicketAssignment.cs",
+              "RelativeToolTip": "Models\\TicketAssignment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T12:53:34.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\wwwroot\\README.md",
+              "RelativeDocumentMoniker": "wwwroot\\README.md",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\wwwroot\\README.md",
+              "RelativeToolTip": "wwwroot\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-08-21T13:01:19.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "DATABASE.md",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\wwwroot\\DATABASE.md",
+              "RelativeDocumentMoniker": "wwwroot\\DATABASE.md",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\it-elective-2-prelim-assignment-1-Mescallado\\wwwroot\\DATABASE.md",
+              "RelativeToolTip": "wwwroot\\DATABASE.md",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwDcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-08-21T13:01:05.384Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

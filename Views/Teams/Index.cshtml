@@ -1,0 +1,36 @@
+﻿@model IEnumerable<it_elective_2_prelim_assignment_1_Mescallado.Models.Team>
+
+@{
+    ViewData["Title"] = "Teams";
+}
+
+<h1>Teams</h1>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Team Name</th>
+            <th>Department</th>
+            <th>Team Members</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var team in Model)
+        {
+            <tr>
+                <td>@team.Name</td>
+                <td>@team.Department?.Name</td>
+                <td>
+                    @if (team.TeamMembers.Any())
+                    {
+                        @string.Join(", ", team.TeamMembers.Select(m => m.Employee.FullName))
+                    }
+                    else
+                    {
+                        <span class="text-muted">No members</span>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

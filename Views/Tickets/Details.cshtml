@@ -1,0 +1,73 @@
+﻿@model it_elective_2_prelim_assignment_1_Mescallado.Models.Ticket
+
+@{
+    ViewData["Title"] = "Ticket Details - " + Model.Id;
+}
+
+<h1>Ticket #@Model.Id</h1>
+
+<dl class="row">
+    <dt class="col-sm-3">Subject</dt>
+    <dd class="col-sm-9">@Model.Title</dd>
+    <dt class="col-sm-3">Description</dt>
+    <dd class="col-sm-9">@Model.Description</dd>
+    <dt class="col-sm-3">Customer</dt>
+    <dd class="col-sm-9">@Model.Requester?.Name</dd>
+    <dt class="col-sm-3">Category</dt>
+    <dd class="col-sm-9">—</dd>
+    <dt class="col-sm-3">Priority</dt>
+    <dd class="col-sm-9">@Model.Priority</dd>
+    <dt class="col-sm-3">Status</dt>
+    <dd class="col-sm-9">@Model.Status</dd>
+    <dt class="col-sm-3">Assignee</dt>
+    <dd class="col-sm-9">@(Model.AssignedTo != null ? Model.AssignedTo.FullName : "Unassigned")</dd>
+    <dt class="col-sm-3">Created</dt>
+    <dd class="col-sm-9">@Model.CreatedAt</dd>
+    <dt class="col-sm-3">Due</dt>
+    <dd class="col-sm-9">—</dd>
+</dl>
+
+<h3>Tags</h3>
+@if (Model.TicketTags.Any())
+{
+    <p>@string.Join(", ", Model.TicketTags.Select(tt => tt.Tag.Name))</p>
+}
+else
+{
+    <p class="text-muted">No tags</p>
+}
+
+<h3>Comments</h3>
+@if (Model.Comments.Any())
+{
+    <ul class="list-group mb-3">
+        @foreach (var c in Model.Comments)
+        {
+            <li class="list-group-item">
+                <strong>@c.Employee?.FullName</strong> — @c.CreatedAt
+                <p>@c.Content</p>
+            </li>
+        }
+    </ul>
+}
+else
+{
+    <p class="text-muted">No comments</p>
+}
+
+<h3>Attachments</h3>
+@if (Model.Attachments.Any())
+{
+    <ul>
+        @foreach (var a in Model.Attachments)
+        {
+            <li>@a.FileName (@a.FileSize bytes)</li>
+        }
+    </ul>
+}
+else
+{
+    <p class="text-muted">No attachments</p>
+}
+
+<a asp-action="Index" class="btn btn-secondary">Back to Tickets</a>

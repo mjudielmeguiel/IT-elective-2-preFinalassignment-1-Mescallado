@@ -1,0 +1,29 @@
+﻿@model IEnumerable<it_elective_2_prelim_assignment_1_Mescallado.Models.Department>
+
+@{
+    ViewData["Title"] = "Departments";
+}
+
+<h1>Departments</h1>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Description</th>
+            <th>Active</th>
+            <th>Employee Count</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var dept in Model)
+        {
+            <tr>
+                <td>@dept.Name</td>
+                <td>@dept.Description</td>
+                <td>@(dept.IsActive ? "Yes" : "No")</td>
+                <td>@dept.Employees.Count</td>
+            </tr>
+        }
+    </tbody>
+</table>

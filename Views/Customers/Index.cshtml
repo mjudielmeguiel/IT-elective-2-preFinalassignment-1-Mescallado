@@ -1,0 +1,31 @@
+﻿@model IEnumerable<it_elective_2_prelim_assignment_1_Mescallado.Models.Customer>
+
+@{
+    ViewData["Title"] = "Customers";
+}
+
+<h1>Customers</h1>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Company</th>
+            <th>Contact Name</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Active</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var cust in Model)
+        {
+            <tr>
+                <td>@cust.Name</td>
+                <td>@cust.Name</td>
+                <td>@cust.Email</td>
+                <td>@cust.Phone</td>
+                <td>@cust.IsActive</td>
+            </tr>
+        }
+    </tbody>
+</table>
